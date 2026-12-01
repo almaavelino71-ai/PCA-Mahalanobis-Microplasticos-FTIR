@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Si utilizas este código, por favor cítalo como se indica a continuación."
+title: "Clasificación de microplásticos en espectros FTIR mediante PCA y distancia de Mahalanobis"
+authors:
+  - family-names: "Avelino Pérez"
+    given-names: "Alma Victoria"
+    affiliation: "Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE)"
+version: "1.0.0"
+date-released: "2026-11-30"
+license: MIT
+type: software
